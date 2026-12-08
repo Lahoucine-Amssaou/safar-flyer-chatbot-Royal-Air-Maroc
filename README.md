@@ -14,7 +14,7 @@ Utilise **LangChain**, **Gemini 1.5 Flash** et **ChromaDB**.
 
 ```bash
 git clone https://github.com/Lahoucine-Amssaou/safar-flyer-chatbot-Royal-Air-Maroc
-cd safar-flyer-chatbot
+cd safar-flyer-chatbot-Royal-Air-Maroc
 pip install -r requirements.txt
 cp .env.example .env
 # Remplis ta clé dans .env
